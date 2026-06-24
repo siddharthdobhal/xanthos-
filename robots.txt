@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://xanthos.in/sitemap.xml
